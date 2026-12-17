@@ -35,3 +35,5 @@ assumptions for this practical.
 
 - Delivery tracking
 - Payment methods other than M-Pesa
+
+|REQ-10| A buyer can view their past orders |Medium|
