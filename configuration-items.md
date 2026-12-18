@@ -9,7 +9,7 @@ second for minor additions, the third for bug fixes.
 
 | ID | Item | Location | Type | Version | Owner | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| REQ-001 | Requirements document | requirements/requirements.md | Document | 0.1 | Product owner | Baselined (tag v0.1-req) |
+| REQ-001 | Requirements document | requirements/requirements.md | Document | 0.2 | Product owner |Changed by CR #1 (to be baselined as v0.2-req) |
 | CFG-001 | Configuration items list | configuration-items.md | Document | 0.1 | Tech lead | Under control |
 | DES-001 | Architecture and screen designs | design/ | Design | not yet created | Tech lead | Planned |
 | CODE-001 | Trader Android app | code/trader-app/ | Source code | not yet created | Developer | Planned |
